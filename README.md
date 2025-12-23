@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-DEEA050623MCHLSNA41
+DEEA050623MCHLSNA4
